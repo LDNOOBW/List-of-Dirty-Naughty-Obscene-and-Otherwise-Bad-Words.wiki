@@ -1,4 +1,4 @@
-This is a list of languages in this repository by the number of bad words in the list. 
+This is a list of languages in this repository by the number of bad words in the list. Ones marked with an asterisk are currently pull requests being reviewed. Nevertheless, many pull request languages (e.g Welsh) have over 75 swears in their respective lists.
 
 | Language      | Number        |
 | ------------- | ------------- | 
@@ -10,6 +10,25 @@ This is a list of languages in this repository by the number of bad words in the
 | Russian       | 151           |
 | Turkish       | 142           |
 | Finnish       | 130           |
+| Hindi         | 119           |
 | Hungarian     | 96            |
 | French        | 91            |
 | Welsh*        | 81            |
+| Korean        | 72            |
+| Portuguese    | 71            |
+| Spanish       | 68            |
+| German        | 66            |
+| Polish        | 54            |
+| Persian       | 45            |
+| Swedish       | 45            |
+| Czech         | 41            |
+| Norwegian     | 40            |
+| Arabic        | 38            |
+| Esperanto     | 37            |
+| Thai          | 31            |
+| Kabyle        | 22            |
+| Danish        | 20            |
+| Filipino      | 14            |
+| French (CAN)  | 7             | 
+| Klingon       | 3             |
+
