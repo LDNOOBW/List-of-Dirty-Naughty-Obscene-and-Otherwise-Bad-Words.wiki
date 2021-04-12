@@ -18,6 +18,7 @@ This is a list of languages in this repository by the number of bad words in the
 | Portuguese    | 71            |
 | Spanish       | 68            |
 | German        | 66            |
+| Afrikaans     | 54            |
 | Polish        | 54            |
 | Persian       | 45            |
 | Swedish       | 45            |
