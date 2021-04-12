@@ -23,12 +23,19 @@ This is a list of languages in this repository by the number of bad words in the
 | Swedish       | 45            |
 | Czech         | 41            |
 | Norwegian     | 40            |
+| Romanian      | 39            |
 | Arabic        | 38            |
 | Esperanto     | 37            |
 | Thai          | 31            |
+| Tamil         | 24            |
 | Kabyle        | 22            |
+| Māori*        | 21            |
 | Danish        | 20            |
+| Samoan*       | 15            | 
+| Tongan*       | 15            |
 | Filipino      | 14            |
+| Kriol*        | 12            |
 | French (CAN)  | 7             | 
 | Klingon       | 3             |
+| Norfuk*       | 3             |
 
