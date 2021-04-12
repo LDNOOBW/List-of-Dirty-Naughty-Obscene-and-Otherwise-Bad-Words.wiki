@@ -28,7 +28,7 @@ This is a list of languages in this repository by the number of bad words in the
 | Arabic        | 38            |
 | Esperanto     | 37            |
 | Thai          | 31            |
-| Tamil         | 24            |
+| Tamil*        | 24            |
 | Kabyle        | 22            |
 | Māori*        | 21            |
 | Danish        | 20            |
