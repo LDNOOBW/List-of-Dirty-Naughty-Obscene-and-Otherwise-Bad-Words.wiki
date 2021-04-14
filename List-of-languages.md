@@ -22,9 +22,9 @@ This is a list of languages with swear word lists on this repository, organised 
 | Kabyle        | Taqbaylit     |
 | Klingon       | Tlhingan      |
 | Korean        | 한국인          |
-| Kriol         | Kriol         |
+| Kriol*        | Kriol         |
 | Māori*        | Māori         |
-| Norfuk        | Norfuk        |
+| Norfuk*       | Norfuk        |
 | Norwegian     | Norsk         |
 | Persian       | فارسی         |
 | Polish        | Polski        |
