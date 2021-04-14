@@ -37,4 +37,5 @@ This is a list of languages with swear word lists on this repository, organised 
 | Tamil*        | தமிழ்           |
 | Thai          | ภาษาไทย        |
 | Turkish       | Türk          |
+| Vietnamese*   | Tiếng Việt    |
 | Welsh*        | Cymraeg       |
