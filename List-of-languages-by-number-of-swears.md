@@ -20,6 +20,7 @@ This is a list of languages in this repository by the number of bad words in the
 | German        | 66            |
 | Afrikaans*    | 54            |
 | Polish        | 54            |
+| Tamil*        | 47            |
 | Persian       | 45            |
 | Swedish       | 45            |
 | Czech         | 41            |
@@ -29,7 +30,6 @@ This is a list of languages in this repository by the number of bad words in the
 | Esperanto     | 37            |
 | Thai          | 31            |
 | Vietnamese*   | 31            |
-| Tamil*        | 24            |
 | Kabyle        | 22            |
 | Māori*        | 21            |
 | Danish        | 20            |
@@ -40,4 +40,5 @@ This is a list of languages in this repository by the number of bad words in the
 | Kriol*        | 12            |
 | French (CAN)  | 7             | 
 | Klingon       | 3             |
+| Tahitian      | 2             |
 
