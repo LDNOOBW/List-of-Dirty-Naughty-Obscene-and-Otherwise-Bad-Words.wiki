@@ -33,11 +33,11 @@ This is a list of languages in this repository by the number of bad words in the
 | Kabyle        | 22            |
 | Māori*        | 21            |
 | Danish        | 20            |
+| Norfuk        | 17            |
 | Samoan*       | 15            | 
 | Tongan*       | 15            |
 | Filipino      | 14            |
 | Kriol*        | 12            |
 | French (CAN)  | 7             | 
 | Klingon       | 3             |
-| Norfuk*       | 3             |
 
