@@ -11,9 +11,9 @@ This is a list of languages in this repository by the number of bad words in the
 | Turkish       | 142           |
 | Finnish       | 130           |
 | Hindi         | 119           |
+| Welsh*        | 110           |
 | Hungarian     | 96            |
 | French        | 91            |
-| Welsh*        | 81            |
 | Korean        | 72            |
 | Portuguese    | 71            |
 | Spanish       | 68            |
