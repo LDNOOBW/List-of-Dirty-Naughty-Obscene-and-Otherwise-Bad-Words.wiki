@@ -23,7 +23,7 @@ This is a list of languages with swear word lists on this repository, organised 
 | Klingon       | Tlhingan      |
 | Korean        | 한국인          |
 | Kriol*        | Kriol         |
-| Māori*        | Māori         |
+| Māori*        |Te Reo Māori   |
 | Norfuk*       | Norfuk        |
 | Norwegian     | Norsk         |
 | Persian       | فارسی         |
@@ -34,6 +34,7 @@ This is a list of languages with swear word lists on this repository, organised 
 | Samoan*       | Gagana Samoa  |
 | Spanish       | Español       |
 | Swedish       | Svenska       |
+| Tahitian      | Reo Tahiti    |
 | Tamil*        | தமிழ்           |
 | Thai          | ภาษาไทย        |
 | Turkish       | Türk          |
