@@ -34,7 +34,7 @@ This is a list of languages with swear word lists on this repository, organised 
 | Samoan*       | Gagana Samoa  |
 | Spanish       | Español       |
 | Swedish       | Svenska       |
-| Tahitian      | Reo Tahiti    |
+| Tahitian*     | Reo Tahiti    |
 | Tamil*        | தமிழ்           |
 | Thai          | ภาษาไทย        |
 | Turkish       | Türk          |
